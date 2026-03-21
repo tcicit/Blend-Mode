@@ -4,7 +4,9 @@ A Python-based desktop application for blending two images using various blend m
 
 ## GUI Screenshot
 
-![screenshot](screenshot.png)
+![Screenshot](screenshot.png)
+
+
 
 ## Features
 
