@@ -1,6 +1,6 @@
 {
-    "mode": "Darken Only",
-    "opacity": 0.5,
+    "mode": "Multiply",
+    "opacity": 1.0,
     "size_preset": "A4 (210\u00d7297 mm)",
     "orientation": "Landscape",
     "dpi": 300,
@@ -8,6 +8,6 @@
     "height": 2480,
     "output_dir": "out",
     "batch": false,
-    "bg_path": "/home/tci/Dokumente/Entwicklung/Python/art/Blend-Mode/in/martin-martz-W0NRebXbsjM-unsplash.jpg",
-    "fg_path": "/home/tci/Dokumente/Entwicklung/Python/art/Blend-Mode/in/richard-horvath-is8jWT-mvng-unsplash.jpg"
+    "bg_path": "/home/tci/Dokumente/Entwicklung/Python/art/Blend-Mode/in/jr-korpa-O-p6tKWPPig-unsplash.jpg",
+    "fg_path": "/home/tci/Dokumente/Entwicklung/Python/art/Blend-Mode/in/nik-MAgPyHRO0AA-unsplash.jpg"
 }

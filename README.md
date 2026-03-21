@@ -2,6 +2,10 @@
 
 A Python-based desktop application for blending two images using various blend modes (such as Soft Light, Multiply, Overlay, etc.). It features a graphical user interface (GUI) built with Tkinter, allowing for real-time previews and batch processing.
 
+## GUI Screenshot
+
+![screenshot](screenshot.png)
+
 ## Features
 
 - **Graphical Interface**: Easy-to-use GUI built with Tkinter.
